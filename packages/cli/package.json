@@ -60,7 +60,7 @@
   "devDependencies": {
     "@behaviortrees/examples": "workspace:*",
     "@modelcontextprotocol/client": "^2.4.0",
-    "@types/node": "^26.6.6",
+    "@types/node": "^26.6.11",
     "esbuild": "^0.28.1",
     "typescript": "~5.7.3",
     "uuid": "^11.1.1",
