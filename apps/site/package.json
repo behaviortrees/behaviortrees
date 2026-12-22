@@ -9,9 +9,9 @@
     "preview": "astro preview"
   },
   "dependencies": {
-    "@astrojs/markdown-satteri": "^0.4.7",
-    "@astrojs/sitemap": "^3.7.4",
-    "astro": "^7.4.7"
+    "@astrojs/markdown-satteri": "^0.5.0",
+    "@astrojs/sitemap": "^3.7.8",
+    "astro": "^7.5.2"
   },
   "devDependencies": {
     "@behaviortrees/examples": "workspace:*"
